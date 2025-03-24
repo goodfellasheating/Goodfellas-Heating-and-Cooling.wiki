@@ -1,6 +1,6 @@
 _**An operational air conditioning system maintains the comfort of the internal environment. If an immediate repair is needed for your AC, or you want preventative maintenance to rule out any future issues, expert service guarantees your cooling system will perform well through the hottest days. Whenever your AC acts up, don't let it go until it dies. Consult professionals today and enjoy the benefits of a cooling system service with efficiency and reliability for a calm summer.**_
 
-![](https://lh6.googleusercontent.com/sNTIMx7g4sDQMOViCmNqqJRamKmcaRTW5KRCfmiedIbap72eqQJrmiTxIn6bCtLWeFQmAcZ88GSi_Lyg7zaAKMgAd_PFRVA0QDafahVBqToIisYQnbCaO4DFTd6jaVptqg=w1280)
+![](https://cdn.nextjournal.com/data/QmU7JNHRDS9cW41aSjrvPe2dCLPKEkWjw48SSJ25gvKi7b?filename=37-Why-Lennox-is-the-premier-HVAC-brand.jpg&content-type=image/jpeg)
 
 In the sweltering heat, an A/C that seems inefficient might just be the thorn that can make you feel uncomfortable from that occasional frictional heat attack. From your air conditioning system making strange noises to blowing just warm air to not turning on, getting it repaired without any delay will ensure you stay comfortably cool. Avail the services of [**Air Conditioning Repair Louisville CO**](https://www.goodfellasheating.com/service-areas/louisville/) to keep your AC in optimal condition today!
 
