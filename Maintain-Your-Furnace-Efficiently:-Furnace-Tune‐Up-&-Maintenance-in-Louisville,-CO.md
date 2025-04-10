@@ -1,6 +1,6 @@
 _**Frays and worn parts can also contribute to bigger problems. Replacing them early during a tune-up avoids sudden system failure. The majority of Louisville homeowners have discovered that regular maintenance will extend the life of their system by years.**_
 
-![](https://lh4.googleusercontent.com/MscMStgxsxJV68zLXQpFayNSr_jvrA4RqxGY0A0QUhTGdL9shICJySeA3mpzNiUMHhY6QS9ee7fNao84rHsTM8L1tS1TxuFwa_BW9Z6Dwp8Akguyy0NiL38is5HRv0GPxQ=w1280)
+![](https://nextjournal.com/data/QmSi8VffXkLucZg3GxGjk7rngJnWMuK9QVHXGUYhPbktBV?filename=Eco-Friendly-Heat-Pumps.jpg&content-type=image/jpeg)
 
 Once the winter season sets in in Louisville, CO, a working furnace is highly vital. A tune-up for the furnace keeps your heating system safe and running efficiently. [**Furnace Tune Up Louisville CO**](https://www.goodfellasheating.com/service-areas/louisville/furnace-repair-louisville-colorado/) also saves energy on the bills. Timely furnace maintenance in Louisville makes sure your home is warm and free from surprise issues.
 
