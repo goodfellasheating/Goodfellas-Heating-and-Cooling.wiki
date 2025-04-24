@@ -28,7 +28,3 @@ A malfunctioning air conditioning system might cause more energy use, which resu
 **Protection of Warranty**
 
 Many air conditioning systems have warranties calling for expert installation and service.  Trying do-it-yourself fixes might invalidate these warranties, thus possibly leaving you with significant out-of-pocket expenses for any following failures.  Engaging a professional guarantees your compliance with warranty conditions, so safeguarding your investment in your air conditioning system. 
-
-**Author Bio**
-
-The owner of Goodfellas Heating and Cooling, brings over a decade of hands-on experience in the HVAC industry. Known for his dedication to customer satisfaction and high-quality workmanship, he leads a team of certified professionals committed to keeping your home comfortable year-round. At Goodfellas, he combines expert knowledge with a passion for reliable service, helping homeowners in Longmont and beyond stay cool when it counts. When he’s not fixing AC units, you’ll find him sharing helpful tips and maintenance advice to make HVAC care simple and stress-free.
