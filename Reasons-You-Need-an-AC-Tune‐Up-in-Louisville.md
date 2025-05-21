@@ -4,7 +4,7 @@ _**Deterioration slows down your air conditioner year after year, putting strain
 
 It ensures that you will be delighted with our AC maintenance services, and you can be certain that we will provide you with the best service in Louisville. The [**AC Tune Up Louisville**](https://www.goodfellasheating.com/service-areas/louisville/), ductwork, thermostat, gas lines, and any other components are examined in detail by the technicians when you schedule an appointment for AC repair. We'll check the airflow, clean the humidifier, and make sure the thermostat is functional.
 
-** *Improved Efficacy:** After a good cleaning and adjustment, your AC will run more efficiently. It will lead to a decrease in your utility expenditures.
+* **Improved Efficacy:** After a good cleaning and adjustment, your AC will run more efficiently. It will lead to a decrease in your utility expenditures.
 
 * **Increased Longevity:** Regular maintenance checks help keep your air conditioner in good working order and catch problems early on.
 
