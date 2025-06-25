@@ -1,6 +1,7 @@
 _**Although furnace servicing seems like just another chore on your home maintenance schedule, its advantages go well beyond a comfortable living room. One investment that always pays off from reduced expenses and improved air quality to more safety and long-term savings. Regular furnace servicing is your greatest friend in home comfort whether your plans call for winter or you just want to maximize your HVAC system.**_
 
-![](blob:https://lite.evernote.com/a082f196-b14c-413e-9b33-806ddf34ce81)
+[![](blob:https://lite.evernote.com/a082f196-b14c-413e-9b33-806ddf34ce81)
+](https://files.cdn-files-a.com/uploads/10510724/normal_685bd4868631f.jpg)
 
 Your furnace becomes the center of the comfort in your house when the temperatures decrease. To run at its best, however, it requires regular maintenance, much like any industrious equipment. [**Furnace Service Thornton CO**](https://www.goodfellasheating.com/service-areas/thornton/furnace-repair-thornton-colorado/) is proactive toward safety, efficiency, and peace of mind rather than just a periodic check-up. Regular servicing pays money in more ways than one, whether your heating system's lifetime is your only goal or you are getting ready for winter.
 
