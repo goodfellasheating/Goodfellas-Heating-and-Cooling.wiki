@@ -1,1 +1,3 @@
 > _**You don't have to replace heat pumps very often. Most heat pumps may last around 15 years. But if you take care of it, you may get a lot more use out of it. Additionally, they require less maintenance than combustion heating systems. It saves homeowners time and money. Heat pumps are a very dependable and long-lasting option for households today.**_
+
+![](https://www.goodfellasheating.com/wp-content/uploads/2024/04/Background-400x250.png)
