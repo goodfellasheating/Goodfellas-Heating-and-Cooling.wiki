@@ -3,7 +3,7 @@
 
 ![](https://www.goodfellasheating.com/wp-content/uploads/2024/04/Background-400x250.png)
 
-Compared to regular [Heat Pump Installation in Louisville](https://www.goodfellasheating.com/service-areas/louisville/heat-pump-installation-louisville-colorado/), Energy Star models may consume 15 to 20 per cent less energy each year. It could save households hundreds of dollars each year. People typically believe that these savings are only about lower utility expenses.
+Compared to regular [**Heat Pump Installation in Louisville**](https://www.goodfellasheating.com/service-areas/louisville/heat-pump-installation-louisville-colorado/), Energy Star models may consume 15 to 20 per cent less energy each year. It could save households hundreds of dollars each year. People typically believe that these savings are only about lower utility expenses.
 
  **Standards for Advanced Energy Efficiency**
 
@@ -23,7 +23,7 @@ Contact our staff to discuss which heat pump system might be the best fit for yo
 
 **Less Energy Efficiency**
 
-When the weather becomes very cold, it's usual to spend more to keep your house warm. However, energy prices shouldn't skyrocket during Kentucky's moderate autumns if you have to update your [HVAC System in Louisville, CO](https://www.goodfellasheating.com/), because you keep taking money out of your bank account when the weather is nice.
+When the weather becomes very cold, it's usual to spend more to keep your house warm. However, energy prices shouldn't skyrocket during Kentucky's moderate autumns if you have to update your [**HVAC System in Louisville, CO**](https://www.goodfellasheating.com/), because you keep taking money out of your bank account when the weather is nice.
 
 **Noisy Sounds**
 
