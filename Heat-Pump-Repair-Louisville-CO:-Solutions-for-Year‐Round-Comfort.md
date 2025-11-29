@@ -7,6 +7,7 @@ Louisville homeowners use the heat pumps in cooling and heating all-round the ye
 **Common Heat Pump Problems**
 
 Leaks of refrigerants decrease efficiency of the system significantly. Your heating pump works all day but does not heat to the desired temperatures wasting energy and money. The presence of ice outside units in winter is an indication of airflow issues or refrigerant leakages that require expert determination. Mechanical failures such as grinding or squealing are indications of mechanical failures in compressors, fans, or motors.
+
 The failure of thermostats leads to a fluctuating temperature in your house. In one room it is tropical and in the other one, the system is active and yet it remains freezing. Quick cycling with the unit coming and going quickly loads the components and does not condition the air adequately. Professional [**Heat Pump Repair Louisville CO**](https://www.goodfellasheating.com/service-areas/louisville/heat-pump-installation-louisville-colorado/) addresses these issues before minor problems become major system failures.
 
 **Repair or Replace Decision**
