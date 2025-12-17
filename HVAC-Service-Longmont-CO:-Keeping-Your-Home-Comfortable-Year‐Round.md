@@ -1,6 +1,6 @@
 _**Keep your home comfortable year-round with professional HVAC Service Longmont CO. From installations and preventive maintenance to emergency repairs, trusted Longmont HVAC Services ensure your heating and cooling systems operate efficiently, saving energy and extending equipment lifespan.**_
 
-![alt](https://lh3.googleusercontent.com/sitesv/AAzXCkfcCqhVMTfbDtofYQvEot0DiN_3ZMCGifM2GPaeJh7HxVKaxP8HostHlA6f0WgFx98CQAEYS_ZzJIvcZCIRwDthmRkM8gRAEa6YpyYxH8CiRnJxEv4ZT2_48WUe26at8Z0EHbePPLdZBQPrRR4Y8uMImqKZrLF9V5Dhwge94TdeyfV5ztXpIsS2OHIQEEUELeVoqtSQkIhKgTlbUrkk1kuvKYAh618Vx-cHxmY=w1280)
+![alt](http://goodfellasheatingus.pbworks.com/f/1765945792/imgi_3_1.jpg)
 
 In Longmont, Colorado, the weather can swing from hot, sunny summers to chilly, snowy winters in the blink of an eye. For homeowners, maintaining a comfortable indoor environment requires a reliable heating, ventilation, and air conditioning system. That’s where professional [**HVAC Service Longmont CO**](https://www.goodfellasheating.com/service-areas/longmont/) comes in. From installations and routine maintenance to emergency repairs, trusted HVAC technicians ensure your system runs efficiently and keeps your home cozy no matter the season.
 
