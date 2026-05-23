@@ -1,6 +1,6 @@
 _**If your furnace is not working well, it can cost you money, make your home uncomfortable and need to be fixed a lot. If you notice that your furnace is having problems, you should think about getting a one before it stops working completely. Whether your furnace is old or not working well, getting a furnace installation in Thornton, CO, is often the best solution to keep your home comfortable and safe.**_
 
-![alt](https://goodfellasheating.notion.site/image/attachment%3A8d65afef-c04f-4955-9773-8ee7914ab40d%3Aimgi_36_Going-Green-in-Boulder-480x233.jpg?table=block&id=369d94ed-afde-80ee-a2b8-e16e2b8f6168&spaceId=aeecbdae-1fb9-49e5-a474-3390f7a30f59&width=900&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl)
+![alt](https://ic.pics.livejournal.com/goodfellasheat/100413755/10107/10107_original.jpg)
 
 When it gets really cold in Colorado during the winter, you need a heating system to stay comfortable and safe. While taking care of your heating system can make it last longer, there comes a time when it just needs to be replaced. If your heating system is not working well or is using a lot of energy, it might be time to get a [**Furnace Installation Thornton CO**](https://www.goodfellasheating.com/service-areas/thornton/furnace-installation-thornton-colorado/) that you can count on.
 
